@@ -1,0 +1,132 @@
+/* Basic reset and typography */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #222;
+    background-color: #f5f9fc;
+}
+
+/* Hero section */
+.hero {
+    position: relative;
+    text-align: center;
+    color: #fff;
+    background-color: #0a3d62;
+    overflow: hidden;
+}
+.hero-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 800px;
+    padding: 20px;
+}
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Buttons */
+.cta-button {
+    background: #0a3d62;
+    color: #fff;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    margin-top: 1rem;
+    display: inline-block;
+    transition: background 0.2s ease-in-out;
+}
+.cta-button:hover {
+    background: #05375a;
+}
+
+/* Sections */
+section {
+    padding: 60px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+section h2 {
+    text-align: center;
+    color: #0a3d62;
+    margin-bottom: 40px;
+}
+
+/* Cards for how-it-works */
+.how-it-works .cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+.card {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    flex: 1;
+    min-width: 260px;
+}
+.card h3 {
+    color: #0a3d62;
+    margin-top: 0;
+}
+
+/* Get involved & contact backgrounds */
+.get-involved {
+    text-align: center;
+    background: #eaf4fb;
+}
+.contact {
+    text-align: center;
+    background: #eaf4fb;
+}
+
+/* Roadmap */
+.roadmap ol {
+    padding-left: 20px;
+}
+.roadmap li {
+    margin-bottom: 0.5rem;
+}
+
+/* FAQ */
+.faq h3 {
+    margin-top: 1rem;
+    color: #0a3d62;
+}
+
+/* Footer */
+footer {
+    background: #0a3d62;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+    .card {
+        min-width: 100%;
+    }
+    .hero-content {
+        padding: 10px;
+    }
+}
